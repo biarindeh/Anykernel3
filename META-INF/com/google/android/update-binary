@@ -410,14 +410,14 @@ if [ -f version ]; then
   ui_printfile version;
   ui_print " ";
 fi;
-ui_print "=====================================";
-ui_print "|  Kernel         : Kaite-愛して     |";
-ui_print "|  Device         : Mi8953          |";
-ui_print "|  Linux version  : 4.9.337         |";
-ui_print "|  Maintainer     : AmeMika         |";
-ui_print "|===================================|";
-ui_print "|      AnyKernel3 by osm0sis        |";
-ui_print "=====================================";
+ui_print "===========================================";
+ui_print "|  Kernel         : Pearl                 |";
+ui_print "|  Device         : Redmi 5 Plus Vince    |";
+ui_print "|  Linux version  : 4.9.337               |";
+ui_print "|  Maintainer     : Cappuccino            |";
+ui_print "|=========================================|";
+ui_print "|      AnyKernel3 by osm0sis              |";
+ui_print "===========================================";
 
 setup_env;
 
